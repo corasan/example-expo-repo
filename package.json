@@ -1,7 +1,7 @@
 {
   "name": "example-expo-repo",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -10,7 +10,11 @@
   },
   "dependencies": {
     "expo": "~55.0.4",
+    "expo-constants": "^55.0.7",
+    "expo-linking": "^55.0.7",
+    "expo-router": "^55.0.4",
     "expo-status-bar": "~55.0.4",
+    "expo-system-ui": "^55.0.9",
     "react": "19.2.0",
     "react-native": "0.83.2"
   },
