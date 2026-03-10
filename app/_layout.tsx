@@ -1,5 +1,10 @@
 import { Stack } from "expo-router";
+import ConvexClientProvider from "../providers/ConvexProvider";
 
 export default function RootLayout() {
-  return <Stack screenOptions={{ headerShown: false }} />;
+  return (
+    <ConvexClientProvider>
+      <Stack screenOptions={{ headerShown: false }} />
+    </ConvexClientProvider>
+  );
 }
